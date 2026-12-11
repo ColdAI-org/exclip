@@ -13,10 +13,10 @@
     "test": "tsx --test test/*.test.ts"
   },
   "dependencies": {
-    "@sodax/dapp-kit": "2.2.0",
-    "@sodax/sdk": "2.2.0",
-    "@sodax/wallet-sdk-react": "2.2.0",
-    "@tanstack/react-query": "^5.90.21",
+    "@sodax/dapp-kit": "2.4.0",
+    "@sodax/sdk": "2.4.0",
+    "@sodax/wallet-sdk-react": "2.4.0",
+    "@tanstack/react-query": "^5.108.6",
     "buffer": "6.0.3",
     "lucide-react": "^0.545.0",
     "react": "catalog:",

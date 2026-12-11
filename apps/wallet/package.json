@@ -17,8 +17,8 @@
   "dependencies": {
     "@clip-wallet/core": "workspace:*",
     "@clip-wallet/vault": "workspace:*",
-    "@noble/hashes": "2.4.0",
-    "viem": "2.57.7"
+    "@noble/hashes": "2.5.0",
+    "viem": "2.58.10"
   },
   "devDependencies": {
     "@exclip/config": "workspace:*",
